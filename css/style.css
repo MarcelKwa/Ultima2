@@ -750,3 +750,72 @@ p { margin: 0 0 var(--space-sm); }
   .dealer-map { height: 280px; }
   .dealer-tools input, .dealer-tools select, .dealer-tools button[data-dealer-locate], .dealer-tools button[data-dealer-search-btn] { width: 100%; min-width: 0; justify-content: center; }
 }
+
+/* Productgroepen op de homepage: alle groepen in één oogopslag */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-md);
+}
+.product-grid .card { display: flex; flex-direction: column; }
+.product-grid .swatch { aspect-ratio: 4 / 4.4; }
+@media (max-width: 1100px) {
+  .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-sm); }
+  .product-grid .card:last-child { grid-column: 1 / -1; }
+  .product-grid .card:last-child .swatch { aspect-ratio: 16 / 9; }
+  .product-grid .card { padding: 0.75rem; }
+  .product-grid .card p { font-size: 0.85rem !important; }
+  .product-grid .swatch-label--chip { font-size: 0.78rem; padding: 0.2rem 0.6rem; }
+}
+
+/* USP-label en uitgelichte eigenschap (bv. lyocell hoes bij CumLaude) */
+.feature-badge {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  background: var(--color-veil-pale);
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  padding: 0.3rem 0.85rem;
+  margin: 0 0 var(--space-sm);
+}
+.feature-badge::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-orange);
+  flex-shrink: 0;
+}
+.feature-callout {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: var(--space-lg);
+  align-items: center;
+  background: var(--color-veil-light);
+  border-radius: var(--radius);
+  padding: var(--space-lg);
+  border-left: 3px solid var(--color-orange);
+}
+.feature-callout h2 { margin-bottom: var(--space-sm); }
+.feature-callout .max-w-prose { margin-bottom: 0; }
+.feature-callout__points { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-sm); }
+.feature-callout__points li {
+  background: var(--color-paper);
+  border-radius: var(--radius);
+  padding: 0.9rem 1.1rem;
+  display: grid;
+  gap: 0.15rem;
+}
+.feature-callout__points strong { font-weight: 600; }
+.feature-callout__points span { font-size: 0.9rem; color: var(--color-undergrowth-dark); }
+@media (max-width: 880px) {
+  .feature-callout { grid-template-columns: 1fr; padding: var(--space-md); }
+}
