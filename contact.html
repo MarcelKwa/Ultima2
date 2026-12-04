@@ -59,83 +59,32 @@
     <div class="container">
       <p class="eyebrow">Contact</p>
       <h1>We horen graag van je.</h1>
-      <p class="lead">Heb je een vraag over onze collecties, wil je dealer worden of zoek je algemene informatie? Vul het formulier in of neem rechtstreeks contact op.</p>
+      <p class="lead">Heb je een vraag over onze collecties, wil je dealer worden of zoek je algemene informatie? Bel of mail ons gerust.</p>
     </div>
   </section>
 
   <section class="section section--white">
-    <div class="container split" style="align-items:flex-start;">
-
-      <div>
-        <p class="eyebrow">Stuur een bericht</p>
-        <h2>Contactformulier</h2>
-
-        <form data-contact-form novalidate>
-          <div class="form-field" style="position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden;" aria-hidden="true">
-            <label for="website">Laat dit veld leeg</label>
-            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
-          </div>
-
-          <div class="form-row">
-            <div class="form-field">
-              <label for="voornaam">Voornaam</label>
-              <input type="text" id="voornaam" name="voornaam" required>
-            </div>
-            <div class="form-field">
-              <label for="achternaam">Achternaam</label>
-              <input type="text" id="achternaam" name="achternaam" required>
-            </div>
-          </div>
-
-          <div class="form-field">
-            <label for="email">E-mailadres</label>
-            <input type="email" id="email" name="email" required>
-          </div>
-
-          <div class="form-field">
-            <label for="onderwerp">Onderwerp</label>
-            <select id="onderwerp" name="onderwerp">
-              <option value="algemeen">Algemene vraag</option>
-              <option value="product">Vraag over een product</option>
-              <option value="dealer">Ik wil dealer worden</option>
-              <option value="overig">Overig</option>
-            </select>
-          </div>
-
-          <div class="form-field">
-            <label for="bericht">Bericht</label>
-            <textarea id="bericht" name="bericht" rows="5" required></textarea>
-          </div>
-
-          <p class="form-note">We gebruiken je gegevens alleen om je vraag te beantwoorden. Lees meer in onze <a href="privacy.html">privacyverklaring</a>.</p>
-          <button type="submit" class="btn btn--primary" data-submit-btn>Bericht versturen</button>
-        </form>
-
-        <div data-form-error style="display:none; border-left-color:#B3261E;" class="notice-banner"></div>
-
-        <div data-form-confirmation style="display:none;" class="notice-banner">
-          Bedankt voor je bericht! We nemen zo snel mogelijk contact met je op.
+    <div class="container">
+      <div class="grid grid--3 contact-grid">
+        <div class="contact-card">
+          <h2>Bel of mail</h2>
+          <p><a href="tel:+31786745434">078 - 674 54 34</a><br><a href="mailto:verkoop@ultimabedden.nl">verkoop@ultimabedden.nl</a></p>
+          <p class="contact-card__note">Voor vragen over onze collecties, materialen en productinformatie.</p>
+        </div>
+        <div class="contact-card">
+          <h2>Hoofdkantoor</h2>
+          <p>Ultima B.V.<br>Nijverheidstraat 9<br>3291 CH Strijen, Nederland</p>
+          <p class="contact-card__note">KvK 23085436 · btw NL805687038B01</p>
+        </div>
+        <div class="contact-card">
+          <h2>Dealer worden</h2>
+          <p>Ben je slaapspecialist en wil je Ultima aan je assortiment toevoegen? Mail naar <a href="mailto:verkoop@ultimabedden.nl?subject=Dealer%20worden">verkoop@ultimabedden.nl</a>.</p>
         </div>
       </div>
-
-      <div>
-        <p class="eyebrow">Direct contact</p>
-        <h2>Gegevens</h2>
-        <div class="card" style="margin-bottom: var(--space-sm);">
-          <h3>Klantenservice</h3>
-          <p class="mb-0"><a href="mailto:verkoop@ultimabedden.nl" style="text-decoration:underline;">verkoop@ultimabedden.nl</a><br><a href="tel:+31786745434" style="text-decoration:underline;">078 - 674 54 34</a></p>
-        </div>
-        <div class="card" style="margin-bottom: var(--space-sm);">
-          <h3>Hoofdkantoor</h3>
-          <p class="mb-0">Ultima B.V.<br>Nijverheidstraat 9<br>3291 CH Strijen, Nederland</p>
-          <p class="mb-0" style="font-size:0.9rem; color: var(--color-undergrowth-dark); margin-top:0.5rem;">KvK 23085436 · btw NL805687038B01</p>
-        </div>
-        <div class="card">
-          <h3>Dealer worden</h3>
-          <p class="mb-0">Ben je slaapspecialist en wil je Ultima aan je assortiment toevoegen? Neem contact op via <a href="mailto:verkoop@ultimabedden.nl" style="text-decoration:underline;">verkoop@ultimabedden.nl</a></p>
-        </div>
+      <div class="contact-dealer">
+        <p>Wil je een bed zien, voelen en uitproberen? Dat kan bij een van onze dealers.</p>
+        <a href="dealers.html" class="btn btn--primary">Vind een dealer</a>
       </div>
-
     </div>
   </section>
 
