@@ -50,3 +50,10 @@ Lokaal (bijvoorbeeld met `vercel dev`) werkt de function ook, mits dezelfde omge
 - Sommige dealers missen nog een e-mailadres (niet in brondata).
 - Overige productdata kussens (afmetingen/hoogtes) nog aan te vullen.
 - De dealerzoeker herkent plaatsnamen, Nederlandse postcodes en dealernamen lokaal en sorteert de lijst altijd op afstand (dichtstbij eerst). Alleen een onbekende zoekterm wordt na Enter/Zoeken opgezocht via Nominatim (OpenStreetMap), nooit tijdens het typen. Bij veel bezoekers kan een eigen geocoding-dienst nodig zijn.
+
+## Livegang
+- Domein: https://www.ultimabedden.nl (gebruikt in canonical-links, social previews, robots.txt en sitemap.xml). Ander domein? Zoek en vervang `www.ultimabedden.nl`.
+- `vercel.json` zet nette URL's aan (`/matrassen` i.p.v. `/matrassen.html`).
+- Lettertypen staan lokaal in `assets/fonts/` (geen verzoeken naar Google).
+- Privacyverklaring: `privacy.html`. Pas aan als er analyse-, advertentie- of andere diensten bijkomen.
+- Contactformulier: zet `RESEND_API_KEY`, `CONTACT_TO_EMAIL` en `CONTACT_FROM_EMAIL` in Vercel en verifieer het afzenderdomein in Resend.

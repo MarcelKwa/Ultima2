@@ -1,3 +1,54 @@
+/* Lettertypen lokaal gehost (geen verzoeken naar Google) */
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/fraunces-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../assets/fonts/fraunces-latin-500-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../assets/fonts/fraunces-latin-600-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Work Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/work-sans-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Work Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../assets/fonts/work-sans-latin-500-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Work Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../assets/fonts/work-sans-latin-600-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Work Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/work-sans-latin-700-normal.woff2") format("woff2");
+}
+
 /* =========================================================
    Ultima — Design System
    Premium beddenmerk: boxsprings, matrassen, ledikanten, kussens
@@ -950,3 +1001,19 @@ p { margin: 0 0 var(--space-sm); }
   .photo-band { min-height: 480px; }
   .photo-band::after { background: linear-gradient(to top, rgba(42,39,35,0.8) 0%, rgba(42,39,35,0.35) 55%, rgba(42,39,35,0) 80%); }
 }
+
+/* Footer: bedrijfsgegevens */
+.footer-address { font-style: normal; font-size: 0.9rem; line-height: 1.7; color: var(--color-ink); margin-top: var(--space-sm); }
+.footer-address a { color: inherit; }
+.footer-bottom a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.form-note { font-size: 0.85rem; color: var(--color-undergrowth-dark); margin: 0 0 var(--space-sm); }
+.form-note a { color: inherit; text-decoration: underline; }
+
+/* Juridische teksten (privacyverklaring) */
+.legal > * { max-width: 72ch; }
+.legal h2 { font-size: 1.5rem; margin: var(--space-lg) 0 var(--space-sm); }
+.legal h2:first-child { margin-top: 0; }
+.legal h3 { font-size: 1.1rem; margin: var(--space-md) 0 0.4rem; }
+.legal a { text-decoration: underline; text-underline-offset: 3px; }
+.legal ul { padding-left: 1.1rem; }
+.legal li { margin-bottom: 0.35rem; }
