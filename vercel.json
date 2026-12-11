@@ -5,20 +5,243 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains" },
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "DENY" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "geolocation=(self), camera=(), microphone=(), payment=(), usb=(), interest-cohort=()" },
-        { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.tile.openstreetmap.org; font-src 'self'; connect-src 'self' https://nominatim.openstreetmap.org; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests" }
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "geolocation=(self), camera=(), microphone=(), payment=(), usb=(), interest-cohort=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.tile.openstreetmap.org; font-src 'self'; connect-src 'self' https://nominatim.openstreetmap.org; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        }
       ]
     },
     {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "(?<sub>.*)\\.vercel\\.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "(?<sub>.*)\\.vercel\\.app"
+        }
+      ],
       "headers": [
-        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/over",
+      "destination": "/over-ons",
+      "permanent": true
+    },
+    {
+      "source": "/over/",
+      "destination": "/over-ons",
+      "permanent": true
+    },
+    {
+      "source": "/over-ultima",
+      "destination": "/over-ons",
+      "permanent": true
+    },
+    {
+      "source": "/over-ultima/",
+      "destination": "/over-ons",
+      "permanent": true
+    },
+    {
+      "source": "/matrassen/initio",
+      "destination": "/matrassen-initio",
+      "permanent": true
+    },
+    {
+      "source": "/matrassen/initio/",
+      "destination": "/matrassen-initio",
+      "permanent": true
+    },
+    {
+      "source": "/matrassen/cumlaude",
+      "destination": "/matrassen-cumlaude",
+      "permanent": true
+    },
+    {
+      "source": "/matrassen/cumlaude/",
+      "destination": "/matrassen-cumlaude",
+      "permanent": true
+    },
+    {
+      "source": "/matrassen/cum-laude",
+      "destination": "/matrassen-cumlaude",
+      "permanent": true
+    },
+    {
+      "source": "/matrassen/cum-laude/",
+      "destination": "/matrassen-cumlaude",
+      "permanent": true
+    },
+    {
+      "source": "/topmatrassen/cumlaude",
+      "destination": "/topmatrassen-cumlaude",
+      "permanent": true
+    },
+    {
+      "source": "/topmatrassen/cumlaude/",
+      "destination": "/topmatrassen-cumlaude",
+      "permanent": true
+    },
+    {
+      "source": "/topmatrassen/initio",
+      "destination": "/topmatrassen-initio",
+      "permanent": true
+    },
+    {
+      "source": "/topmatrassen/initio/",
+      "destination": "/topmatrassen-initio",
+      "permanent": true
+    },
+    {
+      "source": "/shop",
+      "destination": "/producten",
+      "permanent": true
+    },
+    {
+      "source": "/shop/",
+      "destination": "/producten",
+      "permanent": true
+    },
+    {
+      "source": "/winkelwagen",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/winkelwagen/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/afrekenen",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/afrekenen/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/mijn-account",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/mijn-account/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/matrassen/:rest(.+)",
+      "destination": "/matrassen",
+      "permanent": true
+    },
+    {
+      "source": "/topmatrassen/:rest(.+)",
+      "destination": "/topmatrassen",
+      "permanent": true
+    },
+    {
+      "source": "/boxsprings/:rest(.+)",
+      "destination": "/boxsprings",
+      "permanent": true
+    },
+    {
+      "source": "/kussens/:rest(.+)",
+      "destination": "/kussens",
+      "permanent": true
+    },
+    {
+      "source": "/ledikanten/:rest(.+)",
+      "destination": "/ledikanten",
+      "permanent": true
+    },
+    {
+      "source": "/hoofdborden/:rest(.+)",
+      "destination": "/hoofdborden",
+      "permanent": true
+    },
+    {
+      "source": "/product-categorie/:rest(.*)",
+      "destination": "/producten",
+      "permanent": true
+    },
+    {
+      "source": "/product/:slug(.*topper.*)",
+      "destination": "/topmatrassen",
+      "permanent": true
+    },
+    {
+      "source": "/product/:slug(.*topmatras.*)",
+      "destination": "/topmatrassen",
+      "permanent": true
+    },
+    {
+      "source": "/product/:slug(.*kussen.*)",
+      "destination": "/kussens",
+      "permanent": true
+    },
+    {
+      "source": "/product/:slug(.*hoofdbord.*)",
+      "destination": "/hoofdborden",
+      "permanent": true
+    },
+    {
+      "source": "/product/:slug(.*ledikant.*)",
+      "destination": "/ledikanten",
+      "permanent": true
+    },
+    {
+      "source": "/product/:slug(ultima-initio-.*)",
+      "destination": "/matrassen-initio",
+      "permanent": true
+    },
+    {
+      "source": "/product/:slug(ultima-cum-?laude-.*)",
+      "destination": "/matrassen-cumlaude",
+      "permanent": true
+    },
+    {
+      "source": "/product/:slug(ultima-(havea|varis|summum)-.*)",
+      "destination": "/matrassen",
+      "permanent": true
+    },
+    {
+      "source": "/product/:slug(ultima-stricta-.*)",
+      "destination": "/boxsprings",
+      "permanent": true
+    },
+    {
+      "source": "/product/:slug(.*)",
+      "destination": "/producten",
+      "permanent": true
     }
   ]
 }
