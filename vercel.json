@@ -159,6 +159,26 @@
       "permanent": true
     },
     {
+      "source": "/matrassen/havea",
+      "destination": "/matrassen-havea",
+      "permanent": true
+    },
+    {
+      "source": "/matrassen/havea/",
+      "destination": "/matrassen-havea",
+      "permanent": true
+    },
+    {
+      "source": "/matrassen/summum",
+      "destination": "/matrassen-summum",
+      "permanent": true
+    },
+    {
+      "source": "/matrassen/summum/",
+      "destination": "/matrassen-summum",
+      "permanent": true
+    },
+    {
       "source": "/matrassen/:rest(.+)",
       "destination": "/matrassen",
       "permanent": true
@@ -235,7 +255,7 @@
     },
     {
       "source": "/product/:slug(ultima-havea-.*)",
-      "destination": "/matrassen",
+      "destination": "/matrassen-havea",
       "permanent": true
     },
     {
@@ -245,7 +265,7 @@
     },
     {
       "source": "/product/:slug(ultima-summum-.*)",
-      "destination": "/matrassen",
+      "destination": "/matrassen-summum",
       "permanent": true
     },
     {
