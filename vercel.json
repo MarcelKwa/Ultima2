@@ -224,12 +224,27 @@
       "permanent": true
     },
     {
-      "source": "/product/:slug(ultima-cum-?laude-.*)",
+      "source": "/product/:slug(ultima-cum-laude-.*)",
       "destination": "/matrassen-cumlaude",
       "permanent": true
     },
     {
-      "source": "/product/:slug(ultima-(havea|varis|summum)-.*)",
+      "source": "/product/:slug(ultima-cumlaude-.*)",
+      "destination": "/matrassen-cumlaude",
+      "permanent": true
+    },
+    {
+      "source": "/product/:slug(ultima-havea-.*)",
+      "destination": "/matrassen",
+      "permanent": true
+    },
+    {
+      "source": "/product/:slug(ultima-varis-.*)",
+      "destination": "/matrassen",
+      "permanent": true
+    },
+    {
+      "source": "/product/:slug(ultima-summum-.*)",
       "destination": "/matrassen",
       "permanent": true
     },
