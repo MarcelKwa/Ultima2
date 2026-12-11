@@ -101,7 +101,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 
 a {
   color: inherit;
@@ -325,7 +325,7 @@ p { margin: 0 0 var(--space-sm); }
   min-height: 86vh;
   display: flex;
   align-items: center;
-  background-image: url('../assets/hero-bedroom.jpg');
+  background-image: url('../assets/hero-bedroom.webp');
   background-size: cover;
   background-position: center 85%;
   color: var(--color-white);
