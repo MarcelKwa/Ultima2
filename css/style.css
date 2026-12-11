@@ -1036,3 +1036,8 @@ p { margin: 0 0 var(--space-sm); }
 
 /* Platte producten (topmatras) mogen breder in de tegel staan */
 .tile--wide-product img { padding: 6% 3% 22%; }
+
+/* Werken bij: arbeidsvoorwaarden in twee kolommen */
+.vacature-voordelen { columns: 2; column-gap: var(--space-lg); max-width: 860px; }
+.vacature-voordelen li { break-inside: avoid; margin-bottom: 0.35rem; }
+@media (max-width: 640px) { .vacature-voordelen { columns: 1; } }

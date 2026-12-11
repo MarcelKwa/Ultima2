@@ -49,6 +49,41 @@
   ],
   "redirects": [
     {
+      "source": "/vacature",
+      "destination": "/werken-bij",
+      "permanent": true
+    },
+    {
+      "source": "/vacature/",
+      "destination": "/werken-bij",
+      "permanent": true
+    },
+    {
+      "source": "/vacatures",
+      "destination": "/werken-bij",
+      "permanent": true
+    },
+    {
+      "source": "/vacatures/",
+      "destination": "/werken-bij",
+      "permanent": true
+    },
+    {
+      "source": "/werken-bij-ultima",
+      "destination": "/werken-bij",
+      "permanent": true
+    },
+    {
+      "source": "/werken-bij-ultima/",
+      "destination": "/werken-bij",
+      "permanent": true
+    },
+    {
+      "source": "/vacatures/:rest(.+)",
+      "destination": "/werken-bij",
+      "permanent": true
+    },
+    {
       "source": "/over",
       "destination": "/over-ons",
       "permanent": true
