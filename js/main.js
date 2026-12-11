@@ -94,7 +94,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const locateStatus = document.querySelector('[data-dealer-locate-status]');
     const mapEl = document.querySelector('[data-dealer-map]');
 
-    const COUNTRY_NAMES = { nl: 'Nederland', be: 'België', de: 'Duitsland' };
+    const COUNTRY_NAMES = { nl: 'Nederland', be: 'België' };
 
     function haversineKm(lat1, lon1, lat2, lon2) {
       const toRad = (d) => (d * Math.PI) / 180;
