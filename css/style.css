@@ -1031,3 +1031,6 @@ p { margin: 0 0 var(--space-sm); }
 
 /* Hoofdborden: maten onder de afbeelding */
 .hb-spec { margin: 0; font-size: 0.9rem; color: var(--color-undergrowth-dark); }
+
+/* Platte producten (topmatras) mogen breder in de tegel staan */
+.tile--wide-product img { padding: 6% 3% 22%; }
