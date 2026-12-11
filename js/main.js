@@ -80,6 +80,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const searchInput = document.querySelector('[data-dealer-search]');
     const searchBtn = document.querySelector('[data-dealer-search-btn]');
     const countrySelect = document.querySelector('[data-dealer-country]');
+    // Dealers met data-live-from="JJJJ-MM-DD" verschijnen pas vanaf die datum (lokale tijd).
+    const today = new Date();
+    const todayKey = today.getFullYear() + '-' + String(today.getMonth() + 1).padStart(2, '0') + '-' + String(today.getDate()).padStart(2, '0');
+    dealerList.querySelectorAll('.dealer-card[data-live-from]').forEach((card) => {
+      if (card.dataset.liveFrom > todayKey) card.remove();
+      else card.removeAttribute('data-live-from');
+    });
     const cards = Array.from(dealerList.querySelectorAll('.dealer-card'));
     const originalOrder = cards.slice();
     const searchStatus = document.querySelector('[data-dealer-search-status]');
