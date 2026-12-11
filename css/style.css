@@ -1028,3 +1028,6 @@ p { margin: 0 0 var(--space-sm); }
   display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); flex-wrap: wrap;
 }
 .contact-dealer p { margin: 0; font-size: 1.05rem; }
+
+/* Hoofdborden: maten onder de afbeelding */
+.hb-spec { margin: 0; font-size: 0.9rem; color: var(--color-undergrowth-dark); }
